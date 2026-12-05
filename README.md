@@ -3,6 +3,8 @@
 **Generalist engineer** who thrives on solving complex problems.  
 Currently geeking out over **Go**, **C++** and other things. You name it, I probably played with it.
 
+[![Patreon](https://img.shields.io/badge/Patreon-Support_the_workshop-F08C50?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/rustydaemon)
+
 ### 🦄 Tech stack:
 ![.NET/C#](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoft-azure&logoColor=white)
