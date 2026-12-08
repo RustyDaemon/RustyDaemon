@@ -17,7 +17,7 @@ Currently geeking out over **Go**, **C++** and other things. You name it, I prob
 ---
 
 ### 🧑‍💻 Projects:
-Disk media management for your home lab - [HomeMedia on dockerHub](https://hub.docker.com/r/rustydaemon/homemedia).
+Disk media management for your home lab - [HomeMedia](https://github.com/RustyDaemon/home-media).
 
 [Support the workshop](https://www.patreon.com/rustydaemon)
 
